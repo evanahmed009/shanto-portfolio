@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d18">
+<meta name="description" content="Shanto Ahmed — Student portfolio from Bangladesh.">
+<title>Shanto Ahmed | Portfolio</title>
+<style>
+:root{--bg:#070b14;--panel:#111827;--panel2:#151f31;--text:#eef3ff;--muted:#a5b1c7;--line:rgba(255,255,255,.1);--accent:#7c9cff;--accent2:#5eead4}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(67,91,170,.22),transparent 35%),radial-gradient(ellipse at 10% 55%,rgba(24,180,164,.08),transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}.ambient{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.blob{position:absolute;width:340px;height:340px;border-radius:50%;filter:blur(90px);opacity:.16;animation:drift 18s ease-in-out infinite alternate}.blob.one{background:#557cff;top:12%;left:-140px}.blob.two{background:#21cdb7;right:-150px;top:55%;animation-delay:-8s}@keyframes drift{to{transform:translate(90px,-70px) scale(1.2)}}
+header{position:sticky;top:0;z-index:10;background:rgba(9,13,24,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.3px;font-size:1.1rem}.brand span{color:var(--accent)}nav{display:flex;gap:28px;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--text)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 11px;font-size:1rem}
+.hero{min-height:620px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:45px;padding:90px 0}.eyebrow{color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}.hero h1{font-size:clamp(2.7rem,7vw,5.2rem);line-height:1.04;letter-spacing:-3px;margin:18px 0}.hero h1 span{background:linear-gradient(100deg,#9ab2ff,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}.intro{color:var(--muted);max-width:540px;font-size:1.08rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,#7796ff,#6cddcf);color:#08111e;border:0}.btn:hover{transform:translateY(-3px)}.visual{display:grid;place-items:center;position:relative;min-height:330px}.orb{width:min(290px,72vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#293e70,#17243e 55%,#101827);border:1px solid rgba(160,185,255,.25);box-shadow:0 0 90px rgba(91,122,220,.18),inset 0 0 45px rgba(124,156,255,.1);font-size:5rem;font-weight:800;color:#c7d5ff;animation:float 5s ease-in-out infinite}.orb small{display:block;font-size:.78rem;letter-spacing:3px;color:var(--accent2);text-align:center;margin-top:-65px}.ring{position:absolute;width:330px;height:330px;border:1px dashed rgba(155,180,255,.28);border-radius:50%;animation:spin 28s linear infinite}@keyframes float{50%{transform:translateY(-12px)}}@keyframes spin{to{transform:rotate(360deg)}}
+section{padding:78px 0}.section-head{margin-bottom:30px}.kicker{color:var(--accent2);font-size:.76rem;letter-spacing:2px;text-transform:uppercase;font-weight:700}.section-head h2{font-size:clamp(2rem,5vw,3rem);letter-spacing:-1px;margin:8px 0}.section-head p,.muted{color:var(--muted)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{background:linear-gradient(145deg,rgba(21,31,49,.78),rgba(15,23,38,.78));backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}.card:hover{transform:translateY(-7px);border-color:rgba(124,156,255,.45);box-shadow:0 18px 45px rgba(0,0,0,.22)}.card h3{margin:0 0 10px;font-size:1.2rem}.card p{color:var(--muted);margin:0}.tag-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.tag{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:30px;padding:7px 12px;color:#cbd6ec;font-size:.84rem}.placeholder{border:1px dashed rgba(155,180,255,.3);border-radius:15px;padding:20px;color:var(--muted);background:rgba(255,255,255,.02)}.contact{background:linear-gradient(135deg,rgba(124,156,255,.16),rgba(94,234,212,.08));backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:24px;padding:clamp(25px,5vw,48px);display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:5px 0}.contact p{color:var(--muted);margin:0}.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.eyebrow{animation:fadeSlide .9s both}.hero h1{animation:fadeSlide .9s .12s both}.intro{animation:fadeSlide .9s .24s both}.actions{animation:fadeSlide .9s .36s both}@keyframes fadeSlide{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}.btn.primary{box-shadow:0 8px 28px rgba(112,151,255,.2)}.btn.primary:hover{box-shadow:0 12px 34px rgba(112,151,255,.38)}.tag{transition:background .25s,border-color .25s,transform .25s}.tag:hover{background:rgba(124,156,255,.13);border-color:rgba(124,156,255,.4);transform:translateY(-2px)}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:720px){.menu{display:block}nav{display:none;position:absolute;top:71px;left:0;right:0;padding:18px 5%;background:#0d1422;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}nav.open{display:flex}.hero{grid-template-columns:1fr;text-align:center;padding:75px 0 55px;gap:20px;min-height:auto}.intro{margin:auto}.actions{justify-content:center}.visual{min-height:290px}.orb{width:230px;font-size:4rem}.ring{width:265px;height:265px}.about-grid{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><span class="blob one"></span><span class="blob two"></span></div>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">SHANTO<span>.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow">Welcome to my portfolio</div>
+    <h1>Hi, I'm <span>Shanto Ahmed.</span></h1>
+    <p class="intro">A student from Bangladesh, focused on learning, growing, and building a better future one step at a time.</p>
+    <div class="actions"><a class="btn primary" href="#about">Explore my profile ↗</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="visual" aria-label="Decorative initials graphic"><div class="ring"></div><div class="orb">SA<small>STUDENT</small></div></div>
+</section>
+<section id="about" class="reveal"><div class="wrap">
+  <div class="section-head"><div class="kicker">A little about me</div><h2>About Me</h2><p>Get to know who I am and what I'm working towards.</p></div>
+  <div class="about-grid">
+    <article class="card"><h3>My introduction</h3><p>I am a dedicated professional from Bangladesh.</p></article>
+    <article class="card"><h3>My approach</h3><p>I believe in continuous learning, consistency, and improving through new experiences.</p></article>
+  </div>
+</div></section>
+<section id="skills" class="reveal"><div class="wrap">
+  <div class="section-head"><div class="kicker">What I'm learning</div><h2>Skills & Interests</h2><p>This section can be updated with your real skills and interests.</p></div>
+  <div class="placeholder">Add your skills here — for example, subjects you study, languages, software, or practical abilities. Replace this note with your own details.</div>
+</div></section>
+<section id="projects" class="reveal"><div class="wrap">
+  <div class="section-head"><div class="kicker">Things I've worked on</div><h2>My Projects</h2><p>A place to showcase your work and achievements.</p></div>
+  <div class="placeholder">Your projects will appear here. Add a project title, a short description, and a link when you have one to share.</div>
+</div></section>
+<section id="contact" class="reveal"><div class="wrap">
+  <div class="contact"><div><div class="kicker">Let's connect</div><h2>Have a question?</h2><p>Feel free to reach out by email.</p></div><a class="btn primary" href="mailto:shantomolla009@gmail.com">Email me ↗</a></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Shanto Ahmed. All rights reserved.</span><span>Designed with care · Bangladesh</span></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const revealObserver=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+</script>
+</body>
+</html>
